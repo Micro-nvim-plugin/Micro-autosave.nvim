@@ -1,0 +1,1 @@
+# Micro-autosave-plugin.nvim
